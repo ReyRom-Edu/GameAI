@@ -1,4 +1,4 @@
-using static MonoGameAiPatterns.GuardState;
+
 
 namespace MonoGameAiPatterns;
 
